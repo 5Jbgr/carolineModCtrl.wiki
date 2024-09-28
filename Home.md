@@ -7,4 +7,6 @@ Welcome to the carolineModCtrl wiki!
 
 软件升级方法：下载最新的压缩包对旧软件进行覆盖。
 
+**使用0.3之前版本的更新前请先阅读[0.3.2](https://github.com/5Jbgr/carolineModCtrl/releases/tag/v0.3.2)的发行说明。**
+
 **警告**：**请勿随意改动modinfo.db文件，同时升级软件时注意做好此文件的备份工作，防止文件被误删导致所有信息丢失！！！**
